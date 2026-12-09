@@ -19,7 +19,7 @@ Python 논리 연산자의 개념, 동작 원리, 피연산자 반환 규칙,
 11. [Limitations](#11-limitations)
 12. [Best Practices](#12-best-practices)
 13. [Review Questions](#13-review-questions)
-14. [References](#15-references)
+14. [References](#14-references)
 
 ---
 
